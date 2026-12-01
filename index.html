@@ -45,25 +45,32 @@
       <a-marker type="pattern" url="assets/AR2.patt">
             
             <!-- Main Text -->
-            <a-text value="FLYING BIRDS" 
+            <a-text value="There is a bird who can fly, but it has not yet been born" 
                     align="center" 
-                    color="#003311" 
+                    color="#6cb6e0" 
+                    rotation="-90 0 0"
                     position="0 1 0" scale="2 2 2" side="double"
-                    animation="property: position; from: 0 1 0; to: 0 1.2 0; dir: alternate; loop: true; dur: 2000; easing: easeInOutSine">
+                    animation="property: position; from: 0 0.3 0; to: 0 0.3 -0.3; dir: alternate; loop: true; dur: 2000; easing: easeInOutSine">
             </a-text>
 
       </a-marker>
 
+      <a-assets>
+        <img id="bird" src="assets/bird.png">
+      </a-assets>
+
       <!-- marker 3-->
-      <a-marker type="pattern" url="assets/AR2.patt">
+      <a-marker type="pattern" url="assets/AR3.patt">
             
         <!-- Main Text -->
-        <a-text value="FLYING BIRDS" 
-                align="center" 
-                color="#003311" 
-                position="0 1 0" scale="2 2 2" side="double"
-                animation="property: position; from: 0 1 0; to: 0 1.2 0; dir: alternate; loop: true; dur: 2000; easing: easeInOutSine">
-        </a-text>
+        <a-image src = #bird
+            width="2"
+            height="1"
+            position="0 0.8 0"
+            look-at="[camera]"
+            transparent="true"
+            side="double"
+        </a-image src>
 
   </a-marker>
 
